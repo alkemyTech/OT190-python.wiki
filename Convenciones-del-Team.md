@@ -1,4 +1,4 @@
 ## Estructura de directorios
-* lib: SQL Files
+* include: SQL Files
 ## Definiciones de Configuración
 ### Airflow
