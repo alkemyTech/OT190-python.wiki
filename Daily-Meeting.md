@@ -4,3 +4,6 @@ https://vimeo.com/698742055/d07f5c853c
 ## Daily del 13/04/2022
 https://vimeo.com/699392212/81add18c0d
 
+## Daily del 18/04/2022
+https://vimeo.com/700807280/b4b8b73ccc
+
