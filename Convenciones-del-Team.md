@@ -2,7 +2,7 @@
 * include: SQL Files
 
 Ejemplo: 
-SQL_Universidad Tecnológica Nacional.sql
+SQL_Universidad_Tecnologica_Nacional.sql
 
 
 ## Definiciones de Configuración
