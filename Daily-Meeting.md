@@ -13,5 +13,7 @@ https://vimeo.com/701783499/5dee76c562
 https://vimeo.com/701781869/a625905c88
 ## Daily del 21/04/2022
 https://vimeo.com/701777269/f32cbdb1f6
+## Daily del 26/04/2022
+https://vimeo.com/703876301/1fe5ec2689
 ## Planning del 27/04/2022
 https://vimeo.com/703869289/3fdd7e2c75
