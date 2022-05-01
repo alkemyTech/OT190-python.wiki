@@ -11,7 +11,7 @@ DAG_Universidad_Tecnologica_Nacional.py
 
 * files: Archivos .csv obtenidos al realizar la consulta 
 
-* dataset: Contiene los .txt luego de normalizar los datos con pandas
+* datasets: Contiene los .txt luego de normalizar los datos con pandas
 
 * assets: Contiene el archivo de códigos postales/localidades
 
