@@ -17,3 +17,5 @@ https://vimeo.com/701777269/f32cbdb1f6
 https://vimeo.com/703876301/1fe5ec2689
 ## Planning del 27/04/2022
 https://vimeo.com/703869289/3fdd7e2c75
+Daily del 02/05/2022
+https://vimeo.com/705475871/4b630edc89
