@@ -21,3 +21,5 @@ https://vimeo.com/703869289/3fdd7e2c75
 https://vimeo.com/705475871/4b630edc89
 ## Daily del 04/05/2022
 https://vimeo.com/706550100/8a3c51223c
+## Daily del 05/05/2022
+https://vimeo.com/706725844/bb12df7f24
