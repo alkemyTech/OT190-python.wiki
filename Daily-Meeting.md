@@ -29,3 +29,5 @@ https://vimeo.com/707920240/b0082b4592
 https://vimeo.com/708422755/097e17950b
 ## Planning del Sprint 5 del 11/05/2022
 https://vimeo.com/708794476/5cb13c5c27
+## Daily 13/05/2022
+https://vimeo.com/709635083/77da8545ce
